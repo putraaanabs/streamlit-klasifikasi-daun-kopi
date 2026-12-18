@@ -14,3 +14,7 @@ Checkpoint dan citra penelitian disimpan secara lokal. Untuk pemuatan, checkpoin
 ## Penggunaan
 
 Unggah foto satu daun, pilih **Analisis foto**, lalu tinjau skor pengorok daun, karat daun, dan bercak daun Phoma. Buka **Lihat citra yang masuk ke model** untuk memeriksa hasil resize dan padding.
+
+## Streamlit Community Cloud
+
+Pilih repo ini, branch `main`, dan `app_kopi.py` sebagai main file. Gunakan Python 3.12 dan dependensi PyTorch CPU. Aplikasi memerlukan checkpoint saat pengguna memilih Analisis foto.
